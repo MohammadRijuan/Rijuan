@@ -12,6 +12,13 @@ import Courses from '../Components/Courses';
 
 const Home = () => {
     useEffect(() => {
+            if (location.pathname.includes('/')) {
+                document.title = 'Rijuan Portfolio'
+            }
+    
+        }, [location.pathname])
+
+    useEffect(() => {
         AOS.init({ duration: 2000, once: false });
     }, []);
     return (
